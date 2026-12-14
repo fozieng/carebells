@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* The colors of the CAREBELLS app. Use them as classes: bg-brand, text-ink, border-gold ... */
+@theme {
+  --color-ink: #172554;        /* dark text */
+  --color-brand: #1e3a8a;      /* dark blue: buttons, icons, borders */
+  --color-brand-dark: #172e6e;
+  --color-sky: #eaf1fc;        /* light blue: cards */
+  --color-sky-dark: #dce7f9;   /* hover and chosen */
+  --color-bar: #c9d4e5;        /* top bar */
+  --color-panel: #94a3bf;      /* grey-blue panel */
+  --color-gold: #c9973a;       /* CAREBELLS gold */
+  --color-good: #1c7a4a;       /* right answer */
+  --color-good-soft: #ddf3e6;
+  --color-muted: #475569;
+  --color-logout: #dc2626;
+}
+
+body {
+  background: white;
+  color: var(--color-ink);
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
